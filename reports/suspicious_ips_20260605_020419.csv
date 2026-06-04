@@ -1,0 +1,6 @@
+IP Address,Failed Logins,Is Brute Force,Risk Level
+192.168.1.15,12,Yes,HIGH
+10.0.0.5,10,Yes,HIGH
+203.0.113.42,9,Yes,MEDIUM
+192.168.1.99,6,Yes,MEDIUM
+172.16.0.50,5,Yes,MEDIUM

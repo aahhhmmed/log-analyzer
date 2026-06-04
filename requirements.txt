@@ -1,0 +1,12 @@
+# Log Analyzer - Requirements
+# This project uses only Python standard library modules.
+# No external packages need to be installed.
+#
+# Standard library modules used:
+#   os        - file path handling
+#   csv       - CSV export
+#   re        - regular expressions for log parsing
+#   datetime  - timestamp parsing and report generation
+#   collections - defaultdict for IP counting
+#
+# Python version: 3.8+

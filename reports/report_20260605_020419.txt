@@ -1,0 +1,39 @@
+==================================================
+         LOG ANALYSIS REPORT
+  Generated: 2026-06-05 02:04:19
+==================================================
+
+[ SUMMARY ]
+  Total Entries Analyzed : 60
+  Failed Logins          : 45
+  Successful Logins      : 15
+  Invalid Log Lines      : 1
+
+[ SUSPICIOUS IP ADDRESSES ]
+  192.168.1.15         12 failed logins *** BRUTE FORCE ***
+  10.0.0.5             10 failed logins *** BRUTE FORCE ***
+  203.0.113.42         9 failed logins *** BRUTE FORCE ***
+  192.168.1.99         6 failed logins *** BRUTE FORCE ***
+  172.16.0.50          5 failed logins *** BRUTE FORCE ***
+
+[ POTENTIAL BRUTE FORCE ATTACKS ]
+  Threshold: >= 5 failed logins from same IP
+  10.0.0.5             10 failed logins  [ALERT]
+  172.16.0.50          5 failed logins  [ALERT]
+  192.168.1.15         12 failed logins  [ALERT]
+  192.168.1.99         6 failed logins  [ALERT]
+  203.0.113.42         9 failed logins  [ALERT]
+
+[ MOST TARGETED ACCOUNTS ]
+  user3                9 failed attempts
+  user10               7 failed attempts
+  user1                6 failed attempts
+  user22               6 failed attempts
+  user8                4 failed attempts
+
+[ INVALID / UNPARSEABLE LOG LINES ]
+  Line 44: 2025-01-01 08:19:00 INVALID_ENTRY this line is malformed and should be handled
+
+==================================================
+              END OF REPORT
+==================================================
